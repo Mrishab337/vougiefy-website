@@ -83,9 +83,7 @@ function About() {
           </Reveal>
           <Reveal delay={120}>
             <p className="text-xs uppercase tracking-[0.3em] text-accent">Our Vision</p>
-            <h3 className="mt-4 text-3xl md:text-4xl">
-              A new standard for personal luxury.
-            </h3>
+            <h3 className="mt-4 text-3xl md:text-4xl">A new standard for personal luxury.</h3>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
               To become the most trusted name in luxury image transformation — synonymous with
               elegance, discretion and timeless beauty.
@@ -113,14 +111,21 @@ function About() {
 
       <section
         className="relative isolate overflow-hidden bg-cover bg-center py-32 text-center"
-        style={{ backgroundImage: `linear-gradient(oklch(0.34 0.045 55 / 0.55), oklch(0.34 0.045 55 / 0.55)), url(${stylingImg})` }}
+        style={{
+          backgroundImage: `linear-gradient(oklch(0.34 0.045 55 / 0.55), oklch(0.34 0.045 55 / 0.55)), url(${stylingImg})`,
+        }}
       >
         <Reveal>
           <h2 className="mx-auto max-w-2xl px-6 text-4xl leading-tight text-primary-foreground md:text-5xl">
             Ready to begin your transformation?
           </h2>
           <div className="mt-10">
-            <Button asChild variant="luxeOutline" size="luxe" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+            <Button
+              asChild
+              variant="luxeOutline"
+              size="luxe"
+              className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+            >
               <Link to="/contact">Book Consultation</Link>
             </Button>
           </div>

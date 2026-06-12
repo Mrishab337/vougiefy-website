@@ -17,7 +17,8 @@ const buttonVariants = cva(
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
         luxe: "rounded-none border border-primary bg-primary text-primary-foreground uppercase tracking-luxe text-xs font-normal transition-all duration-500 hover:bg-transparent hover:text-primary",
-        luxeOutline: "rounded-none border border-primary bg-transparent text-primary uppercase tracking-luxe text-xs font-normal transition-all duration-500 hover:bg-primary hover:text-primary-foreground",
+        luxeOutline:
+          "rounded-none border border-primary bg-transparent text-primary uppercase tracking-luxe text-xs font-normal transition-all duration-500 hover:bg-primary hover:text-primary-foreground",
       },
       size: {
         default: "h-9 px-4 py-2",

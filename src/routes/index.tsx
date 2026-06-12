@@ -27,10 +27,22 @@ export const Route = createFileRoute("/")({
 });
 
 const services = [
-  { title: "Personal Styling", img: stylingImg, desc: "Curated wardrobes that speak before you do." },
-  { title: "Makeovers", img: makeoverImg, desc: "Refined transformations, every detail considered." },
+  {
+    title: "Personal Styling",
+    img: stylingImg,
+    desc: "Curated wardrobes that speak before you do.",
+  },
+  {
+    title: "Makeovers",
+    img: makeoverImg,
+    desc: "Refined transformations, every detail considered.",
+  },
   { title: "Bridal Styling", img: bridalImg, desc: "Timeless elegance for your defining day." },
-  { title: "Personal Branding", img: aboutImg, desc: "A visual identity that elevates your presence." },
+  {
+    title: "Personal Branding",
+    img: aboutImg,
+    desc: "A visual identity that elevates your presence.",
+  },
 ];
 
 const testimonials = [
@@ -73,10 +85,7 @@ function Home() {
           >
             Luxury Styling, Makeovers &amp; Image Transformation
           </p>
-          <div
-            className="mt-10 animate-fade-up"
-            style={{ animationDelay: "0.9s" }}
-          >
+          <div className="mt-10 animate-fade-up" style={{ animationDelay: "0.9s" }}>
             <Button asChild variant="luxe" size="luxe">
               <Link to="/contact">Book Consultation</Link>
             </Button>
@@ -104,12 +113,12 @@ function Home() {
             </h2>
             <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
               VOUGIEFY is a luxury fashion house devoted to styling, makeovers and image
-              transformation. We believe true elegance is found in the details — the cut, the
-              tone, the quiet confidence of being entirely yourself.
+              transformation. We believe true elegance is found in the details — the cut, the tone,
+              the quiet confidence of being entirely yourself.
             </p>
             <p className="mt-4 max-w-md text-base leading-relaxed text-muted-foreground">
-              Each transformation is a private, considered experience, tailored to the woman
-              behind it.
+              Each transformation is a private, considered experience, tailored to the woman behind
+              it.
             </p>
             <div className="mt-8">
               <Button asChild variant="luxeOutline" size="luxe">
@@ -230,9 +239,7 @@ function Home() {
       {/* CTA */}
       <section className="mx-auto max-w-3xl px-6 py-28 text-center">
         <Reveal>
-          <h2 className="text-4xl leading-tight md:text-5xl">
-            Begin your transformation.
-          </h2>
+          <h2 className="text-4xl leading-tight md:text-5xl">Begin your transformation.</h2>
           <p className="mx-auto mt-6 max-w-md text-base leading-relaxed text-muted-foreground">
             A private consultation is the first step toward your most elevated self.
           </p>

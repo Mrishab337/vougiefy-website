@@ -73,10 +73,7 @@ function WhatWeDo() {
       <section className="mx-auto max-w-7xl px-6 pb-28 md:px-10">
         <div className="space-y-24 md:space-y-32">
           {blocks.map((b, i) => (
-            <div
-              key={b.title}
-              className="grid items-center gap-12 md:grid-cols-2"
-            >
+            <div key={b.title} className="grid items-center gap-12 md:grid-cols-2">
               <Reveal className={i % 2 === 1 ? "md:order-2" : ""}>
                 <img
                   src={b.img}
