@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/Reveal";
 import logo from "@/assets/vougiefy-logo.png";
-import heroImg from "@/assets/hero.jpg";
+
 import aboutImg from "@/assets/about.jpg";
 import stylingImg from "@/assets/service-styling.jpg";
 import bridalImg from "@/assets/service-bridal.jpg";
