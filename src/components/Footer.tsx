@@ -8,18 +8,34 @@ export function Footer() {
         <div>
           <p className="font-serif text-2xl tracking-[0.35em] text-primary">VOUGIEFY</p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Transforming You, Elevating Every Detail. A luxury house for styling,
-            makeovers and image transformation.
+            Transforming You, Elevating Every Detail. A luxury house for styling, makeovers and
+            image transformation.
           </p>
         </div>
 
         <div>
           <h4 className="text-xs uppercase tracking-[0.25em] text-primary">Explore</h4>
           <ul className="mt-5 space-y-3 text-sm text-muted-foreground">
-            <li><Link to="/services" className="transition-colors hover:text-primary">Services</Link></li>
-            <li><Link to="/what-we-do" className="transition-colors hover:text-primary">What We Do</Link></li>
-            <li><Link to="/about" className="transition-colors hover:text-primary">About</Link></li>
-            <li><Link to="/contact" className="transition-colors hover:text-primary">Contact</Link></li>
+            <li>
+              <Link to="/services" className="transition-colors hover:text-primary">
+                Services
+              </Link>
+            </li>
+            <li>
+              <Link to="/what-we-do" className="transition-colors hover:text-primary">
+                What We Do
+              </Link>
+            </li>
+            <li>
+              <Link to="/about" className="transition-colors hover:text-primary">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link to="/contact" className="transition-colors hover:text-primary">
+                Contact
+              </Link>
+            </li>
           </ul>
         </div>
 
