@@ -8,6 +8,7 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import appCss from "../styles.css?url";
 import { Navbar } from "../components/Navbar";
@@ -86,19 +87,45 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "VOUGIEFY is a luxury fashion styling and image transformation house offering personal styling, bridal styling, makeovers and personal branding.",
       },
       { name: "author", content: "VOUGIEFY" },
-      { property: "og:title", content: "VOUGIEFY — Luxury Styling, Makeovers & Image Transformation" },
+      {
+        property: "og:title",
+        content: "VOUGIEFY — Luxury Styling, Makeovers & Image Transformation",
+      },
       {
         property: "og:description",
         content: "Luxury Styling, Makeovers & Image Transformation.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "VOUGIEFY — Luxury Styling, Makeovers & Image Transformation" },
-      { name: "description", content: "VOUGIEFY offers a premium online experience for luxury styling and image transformation." },
-      { property: "og:description", content: "VOUGIEFY offers a premium online experience for luxury styling and image transformation." },
-      { name: "twitter:description", content: "VOUGIEFY offers a premium online experience for luxury styling and image transformation." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17c1456e-da25-418d-908d-0f489deb5df5/id-preview-7e252806--7f8f411c-8ccb-4331-8edb-7a421b658c2b.lovable.app-1781274542686.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17c1456e-da25-418d-908d-0f489deb5df5/id-preview-7e252806--7f8f411c-8ccb-4331-8edb-7a421b658c2b.lovable.app-1781274542686.png" },
+      {
+        name: "twitter:title",
+        content: "VOUGIEFY — Luxury Styling, Makeovers & Image Transformation",
+      },
+      {
+        name: "description",
+        content:
+          "VOUGIEFY offers a premium online experience for luxury styling and image transformation.",
+      },
+      {
+        property: "og:description",
+        content:
+          "VOUGIEFY offers a premium online experience for luxury styling and image transformation.",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "VOUGIEFY offers a premium online experience for luxury styling and image transformation.",
+      },
+      {
+        property: "og:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17c1456e-da25-418d-908d-0f489deb5df5/id-preview-7e252806--7f8f411c-8ccb-4331-8edb-7a421b658c2b.lovable.app-1781274542686.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/17c1456e-da25-418d-908d-0f489deb5df5/id-preview-7e252806--7f8f411c-8ccb-4331-8edb-7a421b658c2b.lovable.app-1781274542686.png",
+      },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -128,6 +155,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <Analytics />
       </body>
     </html>
   );
