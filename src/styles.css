@@ -88,7 +88,11 @@
     -webkit-font-smoothing: antialiased;
   }
 
-  h1, h2, h3, h4, h5 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
     font-family: var(--font-serif);
     font-weight: 400;
     letter-spacing: -0.01em;
@@ -103,7 +107,8 @@
 @utility reveal {
   opacity: 0;
   transform: translateY(28px);
-  transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
     transform 1s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
@@ -127,7 +132,8 @@
 }
 
 @keyframes soft-float {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
     opacity: 0.5;
   }

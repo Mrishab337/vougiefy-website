@@ -58,22 +58,58 @@ function Contact() {
           <Reveal>
             <form onSubmit={onSubmit} className="space-y-6">
               <div className="space-y-2">
-                <Label htmlFor="name" className="text-xs uppercase tracking-[0.2em]">Name</Label>
-                <Input id="name" name="name" required className="rounded-none border-border bg-background" />
+                <Label htmlFor="name" className="text-xs uppercase tracking-[0.2em]">
+                  Name
+                </Label>
+                <Input
+                  id="name"
+                  name="name"
+                  required
+                  className="rounded-none border-border bg-background"
+                />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="email" className="text-xs uppercase tracking-[0.2em]">Email</Label>
-                <Input id="email" name="email" type="email" required className="rounded-none border-border bg-background" />
+                <Label htmlFor="email" className="text-xs uppercase tracking-[0.2em]">
+                  Email
+                </Label>
+                <Input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  className="rounded-none border-border bg-background"
+                />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="phone" className="text-xs uppercase tracking-[0.2em]">Phone</Label>
-                <Input id="phone" name="phone" type="tel" className="rounded-none border-border bg-background" />
+                <Label htmlFor="phone" className="text-xs uppercase tracking-[0.2em]">
+                  Phone
+                </Label>
+                <Input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  className="rounded-none border-border bg-background"
+                />
               </div>
               <div className="space-y-2">
-                <Label htmlFor="message" className="text-xs uppercase tracking-[0.2em]">Message</Label>
-                <Textarea id="message" name="message" rows={5} required className="rounded-none border-border bg-background" />
+                <Label htmlFor="message" className="text-xs uppercase tracking-[0.2em]">
+                  Message
+                </Label>
+                <Textarea
+                  id="message"
+                  name="message"
+                  rows={5}
+                  required
+                  className="rounded-none border-border bg-background"
+                />
               </div>
-              <Button type="submit" variant="luxe" size="luxe" disabled={submitting} className="w-full">
+              <Button
+                type="submit"
+                variant="luxe"
+                size="luxe"
+                disabled={submitting}
+                className="w-full"
+              >
                 {submitting ? "Sending…" : "Send Message"}
               </Button>
             </form>
@@ -100,7 +136,9 @@ function Contact() {
             >
               <Instagram className="size-5 text-accent" />
               <div>
-                <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Instagram</p>
+                <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+                  Instagram
+                </p>
                 <p className="font-serif text-lg">@vougiefy</p>
               </div>
             </a>

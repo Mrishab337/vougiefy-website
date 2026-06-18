@@ -17,7 +17,10 @@ export const Route = createFileRoute("/services")({
           "Explore VOUGIEFY services: personal styling, bridal styling, event styling, personal branding, makeovers and wardrobe consultation.",
       },
       { property: "og:title", content: "Services — VOUGIEFY" },
-      { property: "og:description", content: "Luxury styling, makeovers and image transformation." },
+      {
+        property: "og:description",
+        content: "Luxury styling, makeovers and image transformation.",
+      },
       { property: "og:url", content: "/services" },
     ],
     links: [{ rel: "canonical", href: "/services" }],
@@ -26,12 +29,36 @@ export const Route = createFileRoute("/services")({
 });
 
 const services = [
-  { title: "Personal Styling", img: stylingImg, desc: "A wardrobe curated to your silhouette, lifestyle and aspirations." },
-  { title: "Bridal Styling", img: bridalImg, desc: "Timeless, considered elegance for your most defining moments." },
-  { title: "Event Styling", img: heroImg, desc: "Make every entrance unforgettable with looks built for the occasion." },
-  { title: "Personal Branding", img: aboutImg, desc: "A cohesive visual identity that elevates your professional presence." },
-  { title: "Makeovers", img: makeoverImg, desc: "Refined head-to-toe transformations, every detail intentional." },
-  { title: "Wardrobe Consultation", img: stylingImg, desc: "Edit, refine and reimagine your closet into an effortless capsule." },
+  {
+    title: "Personal Styling",
+    img: stylingImg,
+    desc: "A wardrobe curated to your silhouette, lifestyle and aspirations.",
+  },
+  {
+    title: "Bridal Styling",
+    img: bridalImg,
+    desc: "Timeless, considered elegance for your most defining moments.",
+  },
+  {
+    title: "Event Styling",
+    img: heroImg,
+    desc: "Make every entrance unforgettable with looks built for the occasion.",
+  },
+  {
+    title: "Personal Branding",
+    img: aboutImg,
+    desc: "A cohesive visual identity that elevates your professional presence.",
+  },
+  {
+    title: "Makeovers",
+    img: makeoverImg,
+    desc: "Refined head-to-toe transformations, every detail intentional.",
+  },
+  {
+    title: "Wardrobe Consultation",
+    img: stylingImg,
+    desc: "Edit, refine and reimagine your closet into an effortless capsule.",
+  },
 ];
 
 function Services() {
@@ -40,9 +67,7 @@ function Services() {
       <section className="mx-auto max-w-4xl px-6 py-24 text-center md:py-32">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.3em] text-accent">Our Services</p>
-          <h1 className="mt-5 text-5xl leading-tight md:text-6xl">
-            Crafted for the discerning.
-          </h1>
+          <h1 className="mt-5 text-5xl leading-tight md:text-6xl">Crafted for the discerning.</h1>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground">
             Every service is a private, bespoke experience — designed to reveal the most refined
             version of you.
