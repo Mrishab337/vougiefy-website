@@ -8,6 +8,7 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import appCss from "../styles.css?url";
 import { Navbar } from "../components/Navbar";
@@ -146,6 +147,7 @@ function RootComponent() {
         </main>
         <Footer />
       </div>
+      <Analytics />
     </QueryClientProvider>
   );
 }
